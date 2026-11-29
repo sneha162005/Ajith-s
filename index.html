@@ -1,0 +1,390 @@
+# ==========================================
+# A LITTLE LOVE LETTER FOR AJITH ❤️
+# Created with love using Python
+# ==========================================
+
+html_code = """
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Little Letter For Ajith ❤️</title>
+
+<style>
+
+/* GENERAL PAGE DESIGN */
+
+body {
+    background: linear-gradient(135deg, #ffd6e7, #ffb6c1);
+    font-family: Georgia, serif;
+    text-align: center;
+    overflow-x: hidden;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* MAIN WHITE CARD */
+
+.container {
+    margin: 100px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 25px;
+    width: 75%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    animation: appear 1s ease;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADINGS */
+
+h1 {
+    color: #e75480;
+    font-size: 32px;
+}
+
+h2 {
+    color: #e75480;
+}
+
+/* PARAGRAPHS */
+
+p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* BUTTONS */
+
+button {
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-size: 17px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e75480;
+    transform: scale(1.08);
+}
+
+/* HIDE LETTER INITIALLY */
+
+#letter {
+    display: none;
+}
+
+/* FINAL SCREEN */
+
+#final {
+    display: none;
+    color: #e75480;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff4d88;
+    font-size: 25px;
+    animation: float 6s linear forwards;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+/* FINAL HEART */
+
+.big-heart {
+    font-size: 75px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- OPENING SCREEN -->
+
+<div class="container" id="intro">
+
+    <h1>Hey Ajith! ❤️</h1>
+
+    <p>
+    I made something special for you.
+    </p>
+
+    <p>
+    There's something I want to tell you...
+    </p>
+
+    <p>
+    So please take a moment and open this.
+    </p>
+
+    <button onclick="openLetter()">
+    Open Your Letter 💌
+    </button>
+
+</div>
+
+
+
+<!-- LOVE LETTER -->
+
+<div class="container" id="letter">
+
+    <h1>Dear Ajith ❤️</h1>
+
+    <p>
+    My dear babsyyyyyy,
+        I love you so muchhhhh
+    </p>
+
+    <p>
+    I know things haven't been perfect, and I know
+    I have hurt you. I'm genuinely sorry.
+        The only reason that I fight with you is because you are near to me.
+        But now
+    </p>
+
+    <p>
+    I wish I could give you a big hug right now
+    instead of making you read this little letter.
+    </p>
+
+    <p>
+    You are incredibly special to me. I don't ever
+    want you to feel that you are not loved,
+    appreciated or important.
+    </p>
+
+    <p>
+    I know saying sorry cannot magically fix
+    everything, but I promise to listen, understand
+    and try to be better.
+    </p>
+
+    <p>
+    I don't expect you to forget what happened.
+    I just hope you can find it in your heart
+    to forgive me.
+    </p>
+
+    <p>
+    No matter what, I want you to know that
+    you mean so much to me.
+    </p>
+
+    <h2>
+    Will you forgive your girl? 🥺❤️
+    </h2>
+
+    <button onclick="forgive()">
+    YES, I FORGIVE YOU ❤️
+    </button>
+
+    <button onclick="needHug()">
+    I NEED A HUG FIRST 🥺
+    </button>
+
+</div>
+
+
+
+<!-- FINAL SCREEN -->
+
+<div class="container" id="final">
+
+    <div class="big-heart">
+    ❤️
+    </div>
+
+    <h1>YAYYYYY AJITH!!</h1>
+
+    <h2>I LOVE YOU SO MUCH! 💗</h2>
+
+    <p>
+    Sending you a million hugs and kisses.
+    </p>
+
+    <p>
+    Thank you for being my favourite person.
+    </p>
+
+    <p>
+    You and me, okay? 🥹❤️
+    </p>
+
+    <h2>
+    Forever yours. 💌
+    </h2>
+
+</div>
+
+
+
+<script>
+
+
+// FUNCTION 1: OPEN THE LETTER
+
+function openLetter() {
+
+    document.getElementById("intro").style.display = "none";
+
+    document.getElementById("letter").style.display = "block";
+
+}
+
+
+// FUNCTION 2: FORGIVENESS BUTTON
+
+function forgive() {
+
+    document.getElementById("letter").style.display = "none";
+
+    document.getElementById("final").style.display = "block";
+
+    createHearts();
+
+}
+
+
+// FUNCTION 3: HUG BUTTON
+
+function needHug() {
+
+    alert("Sending Ajith the biggest hug ever! 🫂❤️");
+
+}
+
+
+// FUNCTION 4: CREATE FLOATING HEARTS
+
+function createHearts() {
+
+    for (let i = 0; i < 50; i++) {
+
+        let heart = document.createElement("div");
+
+        heart.innerHTML = "❤️";
+
+        heart.className = "heart";
+
+        heart.style.left = Math.random() * 100 + "vw";
+
+        heart.style.animationDuration =
+        (Math.random() * 3 + 3) + "s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6500);
+
+    }
+
+}
+
+
+// FUNCTION 5: AUTOMATIC FLOATING HEARTS
+
+setInterval(() => {
+
+    let heart = document.createElement("div");
+
+    heart.innerHTML = "💗";
+
+    heart.className = "heart";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.animationDuration =
+    (Math.random() * 3 + 3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6500);
+
+}, 500);
+
+
+</script>
+
+
+</body>
+
+</html>
+"""
+
+
+# ==========================================
+# PYTHON: CREATE THE HTML FILE
+# ==========================================
+
+with open("index.html", "w", encoding="utf-8") as file:
+
+    file.write(html_code)
+
+
+print("Your love letter for Ajith is ready! ❤️")
+
+print("Open index.html in your browser.")
